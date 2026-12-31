@@ -1,0 +1,31 @@
+/* Owl By Myself site: the game's night sky, cream cards and lantern buttons. */
+@font-face { font-family: 'Bagel Fat One'; src: url('BagelFatOne-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url('Figtree.ttf') format('truetype'); font-weight: 300 900; font-display: swap; }
+:root { --night: #0f1230; --dusk: #37335f; --cream: #fbf0dc; --ink: #3b2438; --lantern: #ffc46b; --edge: #c96f38; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; color: var(--ink); font: 500 17px/1.6 'Figtree', system-ui, sans-serif;
+  background: linear-gradient(var(--night), #262758 60%, var(--dusk)) fixed; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+header { text-align: center; margin-bottom: 28px; color: var(--cream); }
+header img { width: 124px; height: 124px; border-radius: 28px; box-shadow: 0 0 48px rgb(255 196 107 / .3); }
+h1, h2, h3, .button { font-family: 'Bagel Fat One', system-ui, sans-serif; font-weight: 400; }
+h1 { font-size: 46px; line-height: 1.1; margin: 20px 0 6px; }
+.tagline { margin: 0; font-size: 19px; }
+.card { background: var(--cream); border-radius: 26px; padding: 28px 28px 18px; margin: 20px 0; }
+h2 { font-size: 25px; line-height: 1.2; margin: 0 0 12px; }
+h2:not(:first-child) { margin-top: 26px; }
+h3 { font-size: 19px; margin: 20px 0 4px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.card a:not(.button) { color: #8a3f12; overflow-wrap: anywhere; }
+.button { display: inline-block; background: var(--lantern); color: var(--ink); font-size: 19px; text-decoration: none; padding: 11px 28px; border-radius: 20px; box-shadow: 0 4px 0 var(--edge); }
+.button:hover { filter: brightness(1.05); }
+a:focus-visible { outline: 3px solid var(--lantern); outline-offset: 3px; }
+.shots { display: flex; gap: 14px; justify-content: center; margin: 24px 0; }
+.shots img { width: 31%; height: auto; border-radius: 22px; border: 2px solid rgb(251 240 220 / .35); }
+.links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+nav { text-align: center; margin-top: 28px; }
+nav a { margin: 0 10px; color: var(--cream); }
+footer { text-align: center; color: #cfc8e6; font-size: 14px; margin-top: 24px; }
+@media (max-width: 480px) { h1 { font-size: 36px; } .card { padding: 22px 20px 12px; } .shots { gap: 8px; } .shots img { border-radius: 12px; } }
